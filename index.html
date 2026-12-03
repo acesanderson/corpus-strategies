@@ -13,41 +13,15 @@
     rel="stylesheet"
   />
 
+  <!-- Compiled Tailwind stylesheet -->
+  <link rel="stylesheet" href="/style.css" />
+
   <!-- Favicon: network hub glyph -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="theme-color" content="#0d1117" />
 
-  <!-- Tailwind CSS (CDN preview build — replace with compiled CSS before deploy) -->
-  <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Tailwind Configuration for Custom Design Tokens & Typography -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            // Everforest dark-medium
-            canvas: '#2d353b',
-            surface: '#343f4c',
-            borderSubtle: '#3d484d',
-            inkPrimary: '#e2e6d3',
-            inkSecondary: '#859289',
-            accentBlue: '#a7c080',
-            accentBlueHover: '#b6cc9a',
-          },
-          fontFamily: {
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          maxWidth: {
-            container: '1100px',
-          },
-        },
-      },
-    };
-  </script>
 </head>
 <body class="bg-canvas text-inkPrimary font-sans antialiased selection:bg-accentBlue selection:text-canvas min-h-screen flex flex-col">
 
