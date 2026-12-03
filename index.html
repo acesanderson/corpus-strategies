@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brian Anderson — Content Partnership Strategy</title>
+
+  <!-- Google Fonts: Newsreader (Editorial Serif), Inter (Clean Sans), JetBrains Mono (Technical Micro-labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS (CDN preview build — replace with compiled CSS before deploy) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration for Custom Design Tokens & Typography -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#0d1117',
+            surface: '#19222a',
+            borderSubtle: '#1c252e',
+            inkPrimary: '#eef2f6',
+            inkSecondary: '#8e9ba8',
+            accentBlue: '#66a3ff',
+            accentBlueHover: '#7db1ff',
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          maxWidth: {
+            container: '1100px',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-canvas text-inkPrimary font-sans antialiased selection:bg-accentBlue selection:text-canvas min-h-screen flex flex-col">
+
+  <!-- Main Centered Page Wrapper -->
+  <div class="w-full max-w-container mx-auto px-6 sm:px-10 md:px-12 flex-1 flex flex-col">
+
+    <!-- 1. Top Header Bar -->
+    <header class="pt-10 sm:pt-12 pb-16 sm:pb-24 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <a
+        href="#"
+        class="font-serif text-xl sm:text-[22px] tracking-[-0.01em] text-inkPrimary hover:opacity-90 transition-opacity"
+      >
+        Brian Anderson
+      </a>
+      <span class="font-mono text-[11px] tracking-[0.14em] uppercase text-inkSecondary">
+        Independent Consultant
+      </span>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1">
+
+      <!-- 2. Hero Section (Two-column layout) -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center pb-16 sm:pb-24">
+
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 flex flex-col items-start">
+          <p class="font-mono text-[11px] tracking-[0.14em] uppercase text-accentBlue mb-5 sm:mb-6">
+            Brian Anderson &nbsp;/&nbsp; Corpus Strategies
+          </p>
+
+          <h1 class="font-serif font-normal text-[40px] sm:text-[52px] lg:text-[56px] leading-[1.08] tracking-[-0.02em] text-inkPrimary mb-6 sm:mb-7 max-w-[600px]">
+            Content partnership strategy for learning and publishing.
+          </h1>
+
+          <p class="font-sans text-[15px] sm:text-[16.5px] leading-[1.65] text-inkSecondary mb-8 sm:mb-9 max-w-[540px]">
+            I spent 15 years at O’Reilly and LinkedIn Learning building content partnership programs from scratch — I help learning companies and publishers build programs that actually ship.
+          </p>
+
+          <!-- Primary CTA pair: email modal + booking -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button
+              type="button"
+              id="open-contact-modal"
+              class="inline-flex items-center justify-center bg-accentBlue hover:bg-accentBlueHover active:scale-[0.99] text-canvas font-sans font-medium text-[13.5px] px-6 py-3.5 rounded-[4px] transition-all duration-150 cursor-pointer focus:outline-none focus:ring-2 focus:ring-accentBlue focus:ring-offset-2 focus:ring-offset-canvas"
+            >
+              Start a conversation
+            </button>
+            <a
+              href="https://calendar.proton.me/bookings#LT6aUArazUvBCooctdeObuAlLg9XatcvXhsIhXHFZ3E="
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center justify-center border border-borderSubtle hover:border-accentBlue text-inkPrimary font-sans font-medium text-[13.5px] px-6 py-3.5 rounded-[4px] transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-accentBlue focus:ring-offset-2 focus:ring-offset-canvas"
+            >
+              Book a call
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Geometric Constellation Visual -->
+        <div class="lg:col-span-5 flex items-center justify-center lg:justify-end">
+          <div class="w-full max-w-[340px] sm:max-w-[380px] aspect-square flex items-center justify-center">
+            <svg
+              viewBox="0 0 360 340"
+              class="w-full h-full overflow-visible"
+              role="img"
+              aria-label="Abstract geometric node network representing content partnerships"
+            >
+              <defs>
+                <radialGradient id="centralGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#66a3ff" stop-opacity="0.35" />
+                  <stop offset="100%" stop-color="#66a3ff" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+
+              <g stroke="#293542" stroke-width="1" stroke-linecap="round">
+                <line x1="88" y1="74" x2="288" y2="62" />
+                <line x1="288" y1="62" x2="310" y2="212" />
+                <line x1="310" y1="212" x2="224" y2="288" />
+                <line x1="224" y1="288" x2="68" y2="250" />
+                <line x1="68" y1="250" x2="54" y2="150" />
+                <line x1="54" y1="150" x2="88" y2="74" />
+
+                <line x1="176" y1="160" x2="88" y2="74" />
+                <line x1="176" y1="160" x2="288" y2="62" />
+                <line x1="176" y1="160" x2="310" y2="212" />
+                <line x1="176" y1="160" x2="224" y2="288" />
+                <line x1="176" y1="160" x2="68" y2="250" />
+
+                <line x1="88" y1="74" x2="134" y2="30" />
+                <line x1="224" y1="288" x2="270" y2="312" />
+              </g>
+
+              <circle cx="176" cy="160" r="24" fill="url(#centralGlow)" />
+
+              <circle cx="134" cy="30" r="3" fill="#b8c4d0" />
+              <circle cx="88" cy="74" r="5" fill="#b8c4d0" />
+              <circle cx="54" cy="150" r="2.8" fill="#b8c4d0" />
+              <circle cx="68" cy="250" r="4.5" fill="#b8c4d0" />
+              <circle cx="224" cy="288" r="6" fill="#b8c4d0" />
+              <circle cx="270" cy="312" r="3" fill="#b8c4d0" />
+              <circle cx="310" cy="212" r="5" fill="#b8c4d0" />
+
+              <circle cx="288" cy="62" r="6" fill="#66a3ff" />
+              <circle cx="176" cy="160" r="9.5" fill="#66a3ff" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Callout Banner ("THE WORK") -->
+      <section aria-labelledby="the-work-label" class="mb-20 sm:mb-24">
+        <div class="bg-surface rounded-[4px] px-6 py-7 sm:px-10 sm:py-9 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-baseline">
+          <div class="md:col-span-3">
+            <span
+              id="the-work-label"
+              class="font-mono text-[11px] tracking-[0.14em] uppercase text-accentBlue block"
+            >
+              The Work
+            </span>
+          </div>
+          <div class="md:col-span-9">
+            <p class="font-sans text-[14.5px] sm:text-[15.5px] leading-[1.68] text-inkPrimary/90 max-w-[650px]">
+              Most partner programs stall. Pilots that never scale, content that never ships, partners who never activate. I help turn that gap into an operating program.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. "What I've built" Section -->
+      <section aria-labelledby="what-ive-built-heading" class="pb-20 sm:pb-28">
+        <h2
+          id="what-ive-built-heading"
+          class="font-serif font-normal text-[28px] sm:text-[32px] tracking-[-0.015em] text-inkPrimary mb-8 sm:mb-10"
+        >
+          What I’ve built
+        </h2>
+
+        <div class="divide-y divide-borderSubtle border-b border-borderSubtle">
+
+          <article class="py-7 sm:py-8 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline group">
+            <div class="md:col-span-1">
+              <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue">
+                01
+              </span>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="font-sans font-medium text-[15.5px] sm:text-[16px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150">
+                Instructor recruitment
+              </h3>
+            </div>
+            <div class="md:col-span-7">
+              <p class="font-sans text-[14px] sm:text-[14.5px] leading-[1.6] text-inkSecondary">
+                From first instructors to networks of hundreds of partners.
+              </p>
+            </div>
+          </article>
+
+          <article class="py-7 sm:py-8 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline group">
+            <div class="md:col-span-1">
+              <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue">
+                02
+              </span>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="font-sans font-medium text-[15.5px] sm:text-[16px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150">
+                Licensing models
+              </h3>
+            </div>
+            <div class="md:col-span-7">
+              <p class="font-sans text-[14px] sm:text-[14.5px] leading-[1.6] text-inkSecondary">
+                Content partnerships built from scratch at O’Reilly and LinkedIn Learning.
+              </p>
+            </div>
+          </article>
+
+          <article class="py-7 sm:py-8 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline group">
+            <div class="md:col-span-1">
+              <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue">
+                03
+              </span>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="font-sans font-medium text-[15.5px] sm:text-[16px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150">
+                Certificate programs &amp; quality standards
+              </h3>
+            </div>
+            <div class="md:col-span-7">
+              <p class="font-sans text-[14px] sm:text-[14.5px] leading-[1.6] text-inkSecondary">
+                Programs and standards supporting hundreds of courses.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    <!-- 5.5 Links Section -->
+    <section class="pb-20 sm:pb-24">
+      <h2 class="font-serif font-normal text-[28px] sm:text-[32px] tracking-[-0.015em] text-inkPrimary mb-8 sm:mb-10">
+        Find me
+      </h2>
+      <div class="divide-y divide-borderSubtle border-y border-borderSubtle">
+        <a href="https://www.linkedin.com/in/brian-anderson-3335b07/" target="_blank" rel="noopener" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5">
+          <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue md:col-span-1">01</span>
+          <span class="font-sans font-medium text-[15.5px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150 md:col-span-4">LinkedIn</span>
+          <span class="font-sans text-[14px] text-inkSecondary md:col-span-7">Professional profile &amp; career history.</span>
+        </a>
+        <a href="https://acesanderson.dev" target="_blank" rel="noopener" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5">
+          <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue md:col-span-1">02</span>
+          <span class="font-sans font-medium text-[15.5px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150 md:col-span-4">Dev blog</span>
+          <span class="font-sans text-[14px] text-inkSecondary md:col-span-7">Technical writing — acesanderson.dev.</span>
+        </a>
+        <a href="https://github.com/acesanderson" target="_blank" rel="noopener" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5">
+          <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue md:col-span-1">03</span>
+          <span class="font-sans font-medium text-[15.5px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150 md:col-span-4">GitHub</span>
+          <span class="font-sans text-[14px] text-inkSecondary md:col-span-7">Code, pipelines, and open-source work.</span>
+        </a>
+        <a href="mailto:brian@corpus-strategies.com" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5">
+          <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue md:col-span-1">04</span>
+          <span class="font-sans font-medium text-[15.5px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150 md:col-span-4">Email</span>
+          <span class="font-sans text-[14px] text-inkSecondary md:col-span-7">brian@corpus-strategies.com</span>
+        </a>
+        <a href="https://calendar.proton.me/bookings#LT6aUArazUvBCooctdeObuAlLg9XatcvXhsIhXHFZ3E=" target="_blank" rel="noopener" class="group grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline py-5">
+          <span class="font-mono text-[11px] tracking-[0.08em] text-accentBlue md:col-span-1">05</span>
+          <span class="font-sans font-medium text-[15.5px] text-inkPrimary group-hover:text-accentBlue transition-colors duration-150 md:col-span-4">Book a call</span>
+          <span class="font-sans text-[14px] text-inkSecondary md:col-span-7">Grab a slot directly on my calendar.</span>
+        </a>
+      </div>
+    </section>
+
+    </main>
+    <footer class="border-t border-borderSubtle py-8 sm:py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p class="font-mono text-[10.5px] sm:text-[11px] tracking-[0.14em] uppercase text-inkSecondary">
+        Learning &nbsp;&times;&nbsp; Publishing &nbsp;&times;&nbsp; Technology
+      </p>
+      <p class="font-mono text-[10.5px] sm:text-[11px] tracking-[0.14em] uppercase text-inkSecondary">
+        03 &nbsp;/&nbsp; Modern Folio
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Contact Modal -->
+  <div
+    id="contact-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-canvas/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="bg-surface border border-borderSubtle rounded-[6px] w-full max-w-md p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-baseline justify-between mb-4">
+        <span class="font-mono text-[10.5px] tracking-[0.14em] uppercase text-accentBlue">
+          Inquiry
+        </span>
+        <button
+          type="button"
+          id="close-contact-modal"
+          class="font-mono text-[11px] tracking-[0.1em] uppercase text-inkSecondary hover:text-inkPrimary transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+
+      <h3 id="modal-title" class="font-serif text-2xl text-inkPrimary mb-2">
+        Start a conversation
+      </h3>
+      <p class="font-sans text-sm text-inkSecondary leading-relaxed mb-6">
+        Tell me briefly about your content partnership goals or publishing roadmap — I read every note.
+      </p>
+
+      <div class="flex items-stretch gap-2 mb-6">
+        <span class="flex-1 bg-canvas border border-borderSubtle rounded-[4px] px-3.5 py-2.5 text-sm text-inkPrimary font-mono overflow-x-auto whitespace-nowrap">
+          brian@corpus-strategies.com
+        </span>
+        <button
+          type="button"
+          id="copy-email"
+          class="border border-borderSubtle hover:border-accentBlue text-inkSecondary hover:text-inkPrimary font-mono text-[11px] tracking-[0.1em] uppercase px-4 rounded-[4px] transition-colors cursor-pointer"
+        >
+          Copy
+        </button>
+      </div>
+
+      <a
+        href="https://calendar.proton.me/bookings#LT6aUArazUvBCooctdeObuAlLg9XatcvXhsIhXHFZ3E="
+        target="_blank"
+        rel="noopener"
+        class="block text-center border border-borderSubtle hover:border-accentBlue text-inkPrimary font-sans font-medium text-[13.5px] px-5 py-2.5 rounded-[4px] transition-colors"
+      >
+        Or book a call directly
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('open-contact-modal');
+      const closeBtn = document.getElementById('close-contact-modal');
+      const modal = document.getElementById('contact-modal');
+      const copyBtn = document.getElementById('copy-email');
+      const EMAIL = 'brian@corpus-strategies.com';
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        copyBtn.textContent = 'Copy';
+      }
+
+      openBtn.addEventListener('click', openModal);
+      closeBtn.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText(EMAIL).then(() => {
+          copyBtn.textContent = 'Copied';
+          setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1600);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
